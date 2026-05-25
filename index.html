@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TinyLearn</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="page">
+
+    <header class="hero">
+      <h1><span>Tiny</span>Learn 🌈</h1>
+      <p>Learn English words in a fun way!</p>
+
+      <form id="wordForm" class="search-box">
+        <input type="text" id="wordInput" placeholder="Type a word like: cat, sun, apple">
+
+        <select id="categorySelect">
+          <option value="">Choose Category</option>
+          <option value="animal">Animals</option>
+          <option value="food">Food</option>
+          <option value="nature">Nature</option>
+          <option value="school">School</option>
+        </select>
+
+        <button type="submit" class="search-btn">🔍 Learn</button>
+        <button type="button" id="clearBtn" class="clear-btn">✕ Clear</button>
+      </form>
+
+      <p id="message">⭐ Type a word to start learning!</p>
+    </header>
+
+    <main class="content">
+      <h2 class="section-title">📚 Word Card</h2>
+      <div id="result" class="result"></div>
+
+      <section class="features">
+        <div class="feature-card">🔊 <strong>Pronunciation</strong><span>Listen and repeat</span></div>
+        <div class="feature-card">📖 <strong>Definition</strong><span>Easy word meaning</span></div>
+        <div class="feature-card">🌟 <strong>Examples</strong><span>Learn with sentences</span></div>
+      </section>
+    </main>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
